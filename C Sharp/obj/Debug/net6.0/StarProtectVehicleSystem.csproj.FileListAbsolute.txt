@@ -1,0 +1,14 @@
+C:\Users\adity\OneDrive\Desktop\C Sharp\bin\Debug\net6.0\StarProtectVehicleSystem.exe
+C:\Users\adity\OneDrive\Desktop\C Sharp\bin\Debug\net6.0\StarProtectVehicleSystem.deps.json
+C:\Users\adity\OneDrive\Desktop\C Sharp\bin\Debug\net6.0\StarProtectVehicleSystem.runtimeconfig.json
+C:\Users\adity\OneDrive\Desktop\C Sharp\bin\Debug\net6.0\StarProtectVehicleSystem.dll
+C:\Users\adity\OneDrive\Desktop\C Sharp\bin\Debug\net6.0\StarProtectVehicleSystem.pdb
+C:\Users\adity\OneDrive\Desktop\C Sharp\obj\Debug\net6.0\StarProtectVehicleSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adity\OneDrive\Desktop\C Sharp\obj\Debug\net6.0\StarProtectVehicleSystem.AssemblyInfoInputs.cache
+C:\Users\adity\OneDrive\Desktop\C Sharp\obj\Debug\net6.0\StarProtectVehicleSystem.AssemblyInfo.cs
+C:\Users\adity\OneDrive\Desktop\C Sharp\obj\Debug\net6.0\StarProtectVehicleSystem.csproj.CoreCompileInputs.cache
+C:\Users\adity\OneDrive\Desktop\C Sharp\obj\Debug\net6.0\StarProtectVehicleSystem.dll
+C:\Users\adity\OneDrive\Desktop\C Sharp\obj\Debug\net6.0\refint\StarProtectVehicleSystem.dll
+C:\Users\adity\OneDrive\Desktop\C Sharp\obj\Debug\net6.0\StarProtectVehicleSystem.pdb
+C:\Users\adity\OneDrive\Desktop\C Sharp\obj\Debug\net6.0\StarProtectVehicleSystem.genruntimeconfig.cache
+C:\Users\adity\OneDrive\Desktop\C Sharp\obj\Debug\net6.0\ref\StarProtectVehicleSystem.dll
